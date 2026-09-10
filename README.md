@@ -1,4 +1,4 @@
-# Prédiction de la qualité de l'eau — AI for Good
+# Prédiction de la qualité de l'eau - AI for Good
 
 Projet éducatif de machine learning avec **données imaginées** pour prédire si un échantillon d'eau est :
 
